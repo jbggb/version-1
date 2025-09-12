@@ -1,1 +1,2 @@
-cambio pruebas
+eliminar sopa
+crear sopa
